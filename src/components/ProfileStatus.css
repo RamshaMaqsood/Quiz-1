@@ -1,0 +1,38 @@
+.status {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 15px;
+}
+
+.status div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.status strong {
+  font-size: 1.2rem;
+  color: #111;
+}
+
+.status p {
+  font-size: 0.9rem;
+  color: #666;
+  margin-top: 5px;
+}
+
+/* Responsive */
+@media (max-width: 400px) {
+  .container {
+    max-width: 300px;
+    padding: 20px 10px;
+  }
+
+  .status strong {
+    font-size: 1rem;
+  }
+
+  .status p {
+    font-size: 0.8rem;
+  }
+}
